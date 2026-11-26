@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, Wallet, LogIn, LogOut } from "lucide-react";
+import { Menu, X, Phone, LogIn, LogOut, Phone as PhoneIcon, MessageCircle, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/useAuth";
 import borixLogo from "@/assets/borix-logo-dark.png";
@@ -50,13 +50,11 @@ export const Navbar = () => {
               <Phone className="w-4 h-4" />
               <span className="text-sm font-medium">+234 903 657 3414</span>
             </a>
+            <a href="https://wa.me/2349036573414" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-primary/80 hover:text-accent transition-colors">
+              <MessageCircle className="w-4 h-4" />
+            </a>
             {user ? (
               <>
-                <Link to="/wallet">
-                  <Button variant="outline" size="sm" className="font-semibold gap-2">
-                    <Wallet className="w-4 h-4" /> My Wallet
-                  </Button>
-                </Link>
                 <Button variant="ghost" size="sm" onClick={signOut} className="font-semibold gap-2 text-muted-foreground">
                   <LogOut className="w-4 h-4" /> Sign Out
                 </Button>
@@ -105,17 +103,18 @@ export const Navbar = () => {
                 </Link>
               ))}
               <div className="pt-4 border-t border-border space-y-3">
+                <a href="tel:+2349036573414" className="flex items-center gap-3 justify-center">
+                  <Phone className="w-4 h-4" />
+                  <span className="text-sm font-semibold">+234 903 657 3414</span>
+                </a>
+                <a href="https://wa.me/2349036573414" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 justify-center text-green-600">
+                  <MessageCircle className="w-5 h-5" />
+                  <span className="text-sm font-semibold">WhatsApp Support</span>
+                </a>
                 {user ? (
-                  <>
-                    <Link to="/wallet" onClick={() => setIsOpen(false)}>
-                      <Button variant="outline" className="w-full font-semibold gap-2">
-                        <Wallet className="w-4 h-4" /> My Wallet
-                      </Button>
-                    </Link>
-                    <Button variant="ghost" className="w-full font-semibold gap-2 text-muted-foreground" onClick={() => { signOut(); setIsOpen(false); }}>
-                      <LogOut className="w-4 h-4" /> Sign Out
-                    </Button>
-                  </>
+                  <Button variant="ghost" className="w-full font-semibold gap-2 text-muted-foreground" onClick={() => { signOut(); setIsOpen(false); }}>
+                    <LogOut className="w-4 h-4" /> Sign Out
+                  </Button>
                 ) : (
                   <Link to="/auth" onClick={() => setIsOpen(false)}>
                     <Button variant="accent" className="w-full font-semibold gap-2">

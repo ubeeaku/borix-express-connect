@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Facebook, Twitter, Instagram, ChevronDown } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, X, Instagram, ChevronDown, MessageCircle } from "lucide-react";
 import borixLogo from "@/assets/borix-logo-white.png";
 
 type Section = "links" | "routes" | null;
@@ -20,16 +20,16 @@ export const Footer = () => {
               <img src={borixLogo} alt="Borix Express" className="h-14 w-auto" />
             </Link>
             <p className="text-white/70 text-sm leading-relaxed">
-              Nigeria's most reliable intercity transport service. Travel safely, comfortably, and on time.
+              Online seat booking for Jos-Abuja travel.
             </p>
             <div className="flex gap-4">
-              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+              <a href="https://x.com/BorisExpressLtd" target="_blank" rel="noopener noreferrer" aria-label="X" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+                <X className="w-5 h-5" />
+              </a>
+              <a href="https://www.facebook.com/share/1E3xjL5gKR/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
                 <Facebook className="w-5 h-5" />
               </a>
-              <a href="#" aria-label="Twitter" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+              <a href="https://www.instagram.com/borixexpress_?knvt=Z3o4Z2ZhbmNveTA4&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
                 <Instagram className="w-5 h-5" />
               </a>
             </div>
@@ -51,9 +51,12 @@ export const Footer = () => {
               {[
                 { name: "Home", path: "/" },
                 { name: "About Us", path: "/about" },
-                { name: "Our Routes", path: "/routes" },
+                { name: "Routes", path: "/routes" },
                 { name: "Book a Ride", path: "/booking" },
                 { name: "Contact Us", path: "/contact" },
+                { name: "Terms of Use", path: "/terms" },
+                { name: "Privacy Policy", path: "/privacy" },
+                { name: "Refund Policy", path: "/refund" },
               ].map((link) => (
                 <li key={link.path}>
                   <Link to={link.path} className="text-white/70 hover:text-accent transition-colors text-sm">
@@ -77,7 +80,7 @@ export const Footer = () => {
             </button>
             <h4 className="hidden md:block font-bold text-lg mb-4">Popular Routes</h4>
             <ul className={`space-y-3 md:block ${openMobile === "routes" ? "block pb-4" : "hidden"}`}>
-              {["Jos → Abuja", "Abuja → Jos"].map((route) => (
+              {["Jos ↔ Abuja"].map((route) => (
                 <li key={route}>
                   <span className="text-white/70 text-sm">{route}</span>
                 </li>
@@ -110,7 +113,7 @@ export const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-accent mt-0.5" />
                 <div>
-                  <p className="text-sm text-white/70">Head Office</p>
+                  <p className="text-sm text-white/70">Based in</p>
                   <p className="font-medium">Jos, Nigeria</p>
                 </div>
               </li>
@@ -120,11 +123,17 @@ export const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-white/60">© 2025 Borix Express. All rights reserved.</p>
+          <p className="text-sm text-white/60">
+            © {new Date().getFullYear()} Borix Express. All rights reserved.
+          </p>
           <div className="flex gap-6 text-sm text-white/60">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-            <Link to="/admin" className="hover:text-white transition-colors">Admin</Link>
+            <a href="https://wa.me/2349036573414" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-2">
+              <MessageCircle className="w-4 h-4" />
+              <span>WhatsApp Support</span>
+            </a>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms of Use</Link>
+            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link to="/refund" className="hover:text-white transition-colors">Refund & Cancellation</Link>
           </div>
         </div>
       </div>

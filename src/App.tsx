@@ -27,6 +27,9 @@ import AdminPayments from "./pages/admin/AdminPayments";
 import AdminSettings from "./pages/admin/AdminSettings";
 import ProtectedAdminRoute from "./components/auth/ProtectedAdminRoute";
 import NotFound from "./pages/NotFound";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
+import Refund from "./pages/Refund";
 import DriveWithUs from "./pages/driver/DriveWithUs";
 import DriverRequirements from "./pages/driver/DriverRequirements";
 import DriverApplication from "./pages/driver/DriverApplication";
@@ -63,6 +66,9 @@ const App = () => (
           <Route path="/driver/forgot-password" element={<DriverForgotPassword />} />
           <Route path="/driver/dashboard" element={<DriverDashboard />} />
           <Route path="/admin" element={<AdminLogin />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/refund" element={<Refund />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/forgot-password" element={<AdminForgotPassword />} />
           <Route path="/reset-password" element={<ResetPassword />} />

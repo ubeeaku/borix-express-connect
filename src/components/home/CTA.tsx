@@ -28,11 +28,10 @@ export const CTA = () => {
           </motion.div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Ready to Start Your Journey?
+            Ready to Book Your Seat?
           </h2>
           <p className="text-lg text-white/80 mb-8">
-            Book your seat now and experience the best intercity transport service in Nigeria.
-            Safe, comfortable, and always on time.
+            Book your Jos-Abuja seat today.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

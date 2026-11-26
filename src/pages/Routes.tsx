@@ -14,7 +14,7 @@ const routes = [
     id: 1,
     origin: "Jos",
     destination: "Abuja",
-    price: 13000,
+    price: 15000,
     duration: "4 hours",
     departures: ["7:00 AM", "1:00 PM"],
     availableSeats: 7,
@@ -24,7 +24,7 @@ const routes = [
     id: 2,
     origin: "Abuja",
     destination: "Jos",
-    price: 13000,
+    price: 15000,
     duration: "4 hours",
     departures: ["7:00 AM", "1:00 PM"],
     availableSeats: 7,
@@ -44,7 +44,7 @@ const Routes = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
+
       {/* Hero Section */}
       <section className="pt-24 pb-12 bg-primary">
         <div className="container-custom">
@@ -54,16 +54,16 @@ const Routes = () => {
             className="text-center py-12"
           >
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">
-              Our Routes & Schedules
+              Jos ↔ Abuja Routes & Schedules
             </h1>
             <p className="text-white/80 text-lg max-w-2xl mx-auto mb-8">
-              Find the best route for your journey. We cover major cities across Nigeria.
+              Book your seat online for Jos to Abuja intercity travel.
             </p>
-            
+
             {/* Search */}
             <div className="max-w-md mx-auto">
               <Input
-                placeholder="Search routes (e.g. Lagos, Abuja)"
+                placeholder="Search routes (Jos, Abuja)"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 className="bg-white/10 border-white/20 text-white placeholder:text-white/60 h-12"
