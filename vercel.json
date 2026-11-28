@@ -5,6 +5,41 @@
       "destination": "/index.html"
     }
   ],
+  "functions": {
+    "api/health.ts": {
+      "runtime": "edge"
+    },
+    "api/supabase-health.ts": {
+      "runtime": "edge"
+    },
+    "api/departures-health.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack-health.ts": {
+      "runtime": "edge"
+    },
+    "api/initialize-health.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack/initialize.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack/verify.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack/webhook.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack/refund.ts": {
+      "runtime": "edge"
+    },
+    "api/bookings/expire.ts": {
+      "runtime": "edge"
+    },
+    "api/wallet/pay.ts": {
+      "runtime": "edge"
+    }
+  },
   "headers": [
     {
       "source": "/api/(.*)",
