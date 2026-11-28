@@ -4,5 +4,19 @@
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
-  ]
+  ],
+  "functions": {
+    "api/health.ts": {
+      "runtime": "edge"
+    },
+    "api/supabase-health.ts": {
+      "runtime": "edge"
+    },
+    "api/departures-health.ts": {
+      "runtime": "edge"
+    },
+    "api/paystack-health.ts": {
+      "runtime": "edge"
+    }
+  }
 }
