@@ -21,7 +21,7 @@ const contactInfo = [
     icon: MessageCircle,
     title: "WhatsApp",
     value: "Chat with us",
-    description: "Quick responses",
+    description: "Quick responses [HOURS]",
     action: "https://wa.me/2349036573414",
   },
   {

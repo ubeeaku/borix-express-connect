@@ -129,7 +129,7 @@ export const Footer = () => {
           <div className="flex gap-6 text-sm text-white/60">
             <a href="https://wa.me/2349036573414" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-2">
               <MessageCircle className="w-4 h-4" />
-              <span>WhatsApp Support</span>
+              <span>WhatsApp Support [HOURS]</span>
             </a>
             <Link to="/terms" className="hover:text-white transition-colors">Terms of Use</Link>
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>

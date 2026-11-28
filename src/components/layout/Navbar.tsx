@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/useAuth";
 import borixLogo from "@/assets/borix-logo-dark.png";
 
+const WHATSAPP_URL = "https://wa.me/2349036573414";
+
 const navLinks = [
   { name: "Home", path: "/" },
   { name: "About Us", path: "/about" },
@@ -67,6 +69,17 @@ export const Navbar = () => {
               </Link>
             )}
           </div>
+
+          {/* Floating WhatsApp Button - Mobile only */}
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="fixed bottom-6 right-6 md:hidden z-40 w-14 h-14 rounded-full bg-green-500 flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors animate-bounce hover:animate-none"
+            aria-label="WhatsApp Support"
+          >
+            <MessageCircle className="w-7 h-7 text-white" />
+          </a>
 
           {/* Mobile Menu Button */}
           <button
