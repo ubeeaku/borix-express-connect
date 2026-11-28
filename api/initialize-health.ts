@@ -12,6 +12,10 @@ import {
   validateBookingInput,
 } from './_lib/supabase.js';
 
+export const config = {
+  runtime: 'edge',
+};
+
 export default async function handler(
   req: VercelRequest,
   res: VercelResponse
